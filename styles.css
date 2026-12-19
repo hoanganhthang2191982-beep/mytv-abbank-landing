@@ -2571,7 +2571,7 @@ input[type="range"].brand-range::-moz-range-thumb {
   max-width: 392px;
   background: #0f172a;
   border-radius: 42px;
-  padding: 12px;
+  padding: 28px 12px 12px;
   box-shadow:
     0 32px 70px rgba(0, 0, 0, 0.6),
     inset 0 0 0 2px rgba(255, 255, 255, 0.16),
@@ -2580,11 +2580,11 @@ input[type="range"].brand-range::-moz-range-thumb {
 
 .phone-notch {
   position: absolute;
-  top: 16px;
+  top: 7px;
   left: 50%;
   transform: translateX(-50%);
-  width: 96px;
-  height: 22px;
+  width: 86px;
+  height: 14px;
   border-radius: 999px;
   background: #020617;
   z-index: 4;
@@ -2750,21 +2750,22 @@ input[type="range"].brand-range::-moz-range-thumb {
 }
 
 .game-modal-close {
-  position: absolute;
-  top: 10px;
-  right: 10px;
-  z-index: 5;
-  width: 36px;
-  height: 36px;
+  position: fixed;
+  top: 16px;
+  right: 18px;
+  z-index: 225;
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  background: rgba(15, 23, 42, 0.82);
+  border: 1.5px solid rgba(255, 255, 255, 0.4);
+  background: rgba(15, 23, 42, 0.88);
   color: #ffffff;
-  font-size: 1.4rem;
+  font-size: 1.6rem;
   line-height: 1;
   cursor: pointer;
   display: grid;
   place-items: center;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
 }
 
 .game-modal-close:hover {
