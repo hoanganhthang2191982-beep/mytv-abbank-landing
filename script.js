@@ -289,7 +289,41 @@
     if (e.key === "Escape" && successModal && successModal.classList.contains("open")) {
       closeModal();
     }
+    if (e.key === "Escape" && gameModal && gameModal.classList.contains("open")) {
+      closeGameModal();
+    }
   });
+
+  /* ------------------------------------------------------------------------
+     5b. Fullscreen Mini Game Modal (Lazy mount/unmount to avoid duplicate audio)
+     ------------------------------------------------------------------------ */
+  const openGameModalBtn = document.getElementById("openGameModalBtn");
+  const closeGameModalBtn = document.getElementById("closeGameModalBtn");
+  const gameModal = document.getElementById("gameModal");
+  const gameModalFrame = document.getElementById("gameModalFrame");
+
+  const closeGameModal = () => {
+    if (!gameModal) return;
+    gameModal.classList.remove("open");
+    gameModal.setAttribute("aria-hidden", "true");
+    if (gameModalFrame) gameModalFrame.removeAttribute("src");
+    document.body.style.overflow = "";
+  };
+
+  if (openGameModalBtn && gameModal && gameModalFrame) {
+    openGameModalBtn.addEventListener("click", () => {
+      gameModalFrame.setAttribute("src", "./minigame/index.html");
+      gameModal.classList.add("open");
+      gameModal.setAttribute("aria-hidden", "false");
+      document.body.style.overflow = "hidden";
+    });
+  }
+  if (closeGameModalBtn) closeGameModalBtn.addEventListener("click", closeGameModal);
+  if (gameModal) {
+    gameModal.addEventListener("click", (e) => {
+      if (e.target === gameModal) closeGameModal();
+    });
+  }
 
   if (leadForm) {
     const fullName = document.getElementById("fullName");

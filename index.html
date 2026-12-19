@@ -23,6 +23,7 @@
       <nav class="main-nav" aria-label="Điều hướng chính">
         <a href="#uu-dai">Ưu đãi</a>
         <a href="#tinh-tien-hoan">Tính tiền hoàn</a>
+        <a href="#mini-game" class="nav-game-link"><span class="nav-game-dot" aria-hidden="true"></span>Mini Game Tết</a>
         <a href="#dac-quyen">Đặc quyền</a>
         <a href="#cach-mo-the">Cách mở thẻ</a>
         <a href="#faq">FAQ</a>
@@ -45,6 +46,7 @@
   <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
     <a href="#uu-dai">Ưu đãi hệ sinh thái VNPT</a>
     <a href="#tinh-tien-hoan">Tính thử tiền hoàn 15%</a>
+    <a href="#mini-game">Mini Game Tết MyTV</a>
     <a href="#dac-quyen">Đặc quyền thẻ ABBANK</a>
     <a href="#cach-mo-the">Quy trình 3 bước</a>
     <a href="#faq">Thể lệ &amp; Câu hỏi thường gặp</a>
@@ -367,6 +369,77 @@
       </div>
     </section>
 
+    <!-- ================= Section 3.5: Mini Game Tết MyTV × ABBANK ================= -->
+    <section class="section minigame-section" id="mini-game">
+      <div class="container minigame-grid">
+        <div class="minigame-info reveal">
+          <div class="eyebrow eyebrow-festive">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Minigame tương tác · Tết MyTV × ABBANK
+          </div>
+
+          <h2 class="minigame-title">
+            Đập Niêu Đón Lộc –<br />
+            <span class="gradient-festive">Rinh quà Tết &amp; ưu đãi hoàn 300K</span>
+          </h2>
+
+          <p class="minigame-desc">
+            Chơi ngay 20 giây cực vui ngay trên trang (không cần đăng nhập trước)!
+            <strong>5 giây cuối Giờ Vàng x2 điểm</strong> — săn quà giải trí MyTV và giữ suất hoàn tiền 15% thẻ tín dụng ABBANK.
+          </p>
+
+          <div class="minigame-banner-card">
+            <img src="./assets/minigame-tet-banner.jpg" alt="Minh họa Tết MyTV Đập Niêu Đón Lộc" />
+            <div class="minigame-banner-overlay">
+              <span class="prize-chip">Smart TV 55&quot;</span>
+              <span class="prize-chip">Voucher MyTV VIP 50%</span>
+              <span class="prize-chip">Miễn phí 15 ngày</span>
+              <span class="prize-chip chip-highlight">+ Hoàn 15% ABBANK</span>
+            </div>
+          </div>
+
+          <div class="minigame-actions">
+            <button type="button" class="btn btn-primary btn-lg" id="openGameModalBtn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polyline points="15 3 21 3 21 9"></polyline>
+                <polyline points="9 21 3 21 3 15"></polyline>
+                <line x1="21" y1="3" x2="14" y2="10"></line>
+                <line x1="3" y1="21" x2="10" y2="14"></line>
+              </svg>
+              Chơi toàn màn hình
+            </button>
+            <a href="#dang-ky" class="btn btn-outline-light btn-lg">
+              Đăng ký thẻ hoàn 300K
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="12" y1="5" x2="12" y2="19"></line>
+                <polyline points="19 12 12 19 5 12"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="minigame-phone-col reveal">
+          <div class="phone-glow" aria-hidden="true"></div>
+          <div class="phone-mockup">
+            <div class="phone-notch" aria-hidden="true">
+              <span class="notch-speaker"></span>
+              <span class="notch-cam"></span>
+            </div>
+            <div class="phone-screen">
+              <iframe
+                id="minigameFrame"
+                src="./minigame/index.html"
+                title="Mini Game Đập Niêu Đón Lộc - MyTV Tết"
+                loading="lazy"
+                allow="autoplay"
+              ></iframe>
+            </div>
+          </div>
+          <p class="phone-caption">Chạm trực tiếp vào màn hình điện thoại bên trên để bắt đầu đập niêu!</p>
+        </div>
+      </div>
+    </section>
+
     <!-- ================= Section 4: Bento Grid Privileges ================= -->
     <section class="section section-tint" id="dac-quyen">
       <div class="container">
@@ -494,7 +567,7 @@
 
           <article class="persona-card reveal">
             <div class="persona-media">
-              <img src="./assets/vnpt-telecom.webp" alt="Minh họa kết nối hệ sinh thái số đa thiết bị VNPT" style="object-fit: cover; object-position: center;" />
+              <img src="./assets/lifestyle-cinema-sports.jpg" alt="Cặp đôi bạn trẻ Việt Nam xem phim và thể thao trên Smart TV và tablet" />
               <span class="persona-saving-badge">Hoàn ~120.000đ</span>
             </div>
             <div class="persona-body">
@@ -538,6 +611,22 @@
           <p class="section-desc">
             Không còn thủ tục giấy tờ phức tạp. Đội ngũ ABBANK &amp; MyTV đồng hành hỗ trợ bạn xuyên suốt quá trình kích hoạt thẻ.
           </p>
+        </div>
+
+        <div class="process-feature-banner reveal">
+          <div class="process-feature-media">
+            <img src="./assets/illustration-digital-card.jpg" alt="Minh họa 3D thẻ tín dụng số kết nối Internet, MyTV và hoàn tiền" />
+          </div>
+          <div class="process-feature-body">
+            <span class="process-feature-tag">Trải nghiệm số mượt mà</span>
+            <h3>Kết nối 1 lần — Tự động hoàn tiền mỗi kỳ cước</h3>
+            <p>Chỉ cần liên kết thẻ tín dụng ABBANK trên ứng dụng My VNPT hoặc VNPT Money, mọi hóa đơn Internet, Data 5G và MyTV đều tự động gia hạn không gián đoạn.</p>
+            <div class="process-stats">
+              <div><strong>2 phút</strong><span>Đăng ký Online</span></div>
+              <div><strong>45 ngày</strong><span>Miễn lãi tối đa</span></div>
+              <div><strong>15%</strong><span>Hoàn tới 300.000đ</span></div>
+            </div>
+          </div>
         </div>
 
         <div class="steps-grid">
@@ -886,6 +975,14 @@
       <span>Đặc quyền VNPT × ABBANK</span>
     </div>
     <a href="#dang-ky" class="btn btn-primary btn-sm">Mở thẻ ngay</a>
+  </div>
+
+  <!-- ================= Fullscreen Mini Game Modal ================= -->
+  <div class="game-modal-backdrop" id="gameModal" role="dialog" aria-modal="true" aria-label="Chơi toàn màn hình Đập Niêu Đón Lộc" aria-hidden="true">
+    <div class="game-modal-stage">
+      <button type="button" class="game-modal-close" id="closeGameModalBtn" aria-label="Đóng Mini Game">×</button>
+      <iframe id="gameModalFrame" title="Đập Niêu Đón Lộc - Chế độ toàn màn hình" allow="autoplay"></iframe>
+    </div>
   </div>
 
   <!-- ================= Success Confirmation Modal ================= -->

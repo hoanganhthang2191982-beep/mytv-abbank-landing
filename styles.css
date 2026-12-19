@@ -2412,3 +2412,400 @@ input[type="range"].brand-range::-moz-range-thumb {
     justify-content: center;
   }
 }
+
+/* ==========================================================================
+   Mini Game Tết Nav Accent, Showcase Section, Process Feature & Game Modal
+   ========================================================================== */
+.main-nav a.nav-game-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  color: #b42318;
+}
+
+.main-nav a.nav-game-link:hover {
+  color: var(--abbank-orange);
+}
+
+.nav-game-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--abbank-orange);
+  box-shadow: 0 0 0 3px rgba(243, 112, 33, 0.25);
+  animation: pulseDot 1.8s ease-in-out infinite;
+}
+
+@keyframes pulseDot {
+  0%, 100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.25); opacity: 0.72; }
+}
+
+/* Mini Game Showcase Section */
+.minigame-section {
+  position: relative;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 12% 20%, rgba(220, 38, 38, 0.34) 0%, transparent 45%),
+    radial-gradient(circle at 86% 26%, rgba(243, 112, 33, 0.24) 0%, transparent 44%),
+    radial-gradient(circle at 50% 90%, rgba(0, 114, 206, 0.22) 0%, transparent 50%),
+    linear-gradient(150deg, #1b0912 0%, #310815 44%, #091d34 100%);
+  color: #ffffff;
+}
+
+.minigame-grid {
+  display: grid;
+  grid-template-columns: 1.04fr 0.96fr;
+  align-items: center;
+  gap: 48px;
+}
+
+.eyebrow-festive {
+  color: #fde68a;
+  background: rgba(250, 204, 21, 0.14);
+  border: 1px solid rgba(250, 204, 21, 0.36);
+}
+
+.minigame-title {
+  margin: 0 0 16px;
+  font-size: clamp(1.95rem, 3.6vw, 2.85rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: #ffffff;
+}
+
+.gradient-festive {
+  background: linear-gradient(95deg, #fde047 0%, #fb923c 55%, #f87171 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.minigame-desc {
+  margin: 0 0 24px;
+  font-size: 1.02rem;
+  color: #f1d9df;
+  line-height: 1.65;
+}
+
+.minigame-desc strong {
+  color: #fef08a;
+}
+
+.minigame-banner-card {
+  position: relative;
+  border-radius: 22px;
+  overflow: hidden;
+  border: 1.5px solid rgba(250, 204, 21, 0.32);
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.42);
+  margin-bottom: 26px;
+  aspect-ratio: 16 / 9;
+  background: #2b0710;
+}
+
+.minigame-banner-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.minigame-banner-overlay {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 28px 16px 14px;
+  background: linear-gradient(180deg, transparent 0%, rgba(20, 4, 10, 0.88) 72%);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.prize-chip {
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: #fef3c7;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid rgba(250, 204, 21, 0.42);
+  backdrop-filter: blur(8px);
+  padding: 6px 12px;
+  border-radius: var(--radius-pill);
+}
+
+.prize-chip.chip-highlight {
+  background: var(--grad-orange);
+  border-color: rgba(255, 255, 255, 0.32);
+  color: #ffffff;
+}
+
+.minigame-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Smartphone Mockup Stage */
+.minigame-phone-col {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.phone-glow {
+  position: absolute;
+  width: 340px;
+  height: 520px;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -52%);
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(250, 204, 21, 0.25) 0%, rgba(243, 112, 33, 0.2) 45%, transparent 74%);
+  filter: blur(42px);
+  pointer-events: none;
+}
+
+.phone-mockup {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 392px;
+  background: #0f172a;
+  border-radius: 42px;
+  padding: 12px;
+  box-shadow:
+    0 32px 70px rgba(0, 0, 0, 0.6),
+    inset 0 0 0 2px rgba(255, 255, 255, 0.16),
+    0 0 0 1px rgba(250, 204, 21, 0.24);
+}
+
+.phone-notch {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 96px;
+  height: 22px;
+  border-radius: 999px;
+  background: #020617;
+  z-index: 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.notch-speaker {
+  width: 38px;
+  height: 4px;
+  border-radius: 4px;
+  background: #1e293b;
+}
+
+.notch-cam {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #0f766e;
+  box-shadow: inset 0 0 2px #5eead4;
+}
+
+.phone-screen {
+  border-radius: 30px;
+  overflow: hidden;
+  background: #5e050d;
+  height: 688px;
+  position: relative;
+}
+
+.phone-screen iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.phone-caption {
+  margin: 14px 0 0;
+  font-size: 0.84rem;
+  color: #fde68a;
+  text-align: center;
+  font-weight: 600;
+}
+
+/* Section 6: Digital Card Feature Banner */
+.process-feature-banner {
+  background: linear-gradient(135deg, #071a2f 0%, #063554 55%, #005b6d 100%);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  align-items: center;
+  margin-bottom: 36px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.process-feature-media {
+  height: 100%;
+  min-height: 260px;
+  overflow: hidden;
+}
+
+.process-feature-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.process-feature-body {
+  padding: 36px 40px;
+  color: #ffffff;
+}
+
+.process-feature-tag {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(0, 174, 239, 0.18);
+  color: #a7e9ff;
+  border: 1px solid rgba(0, 174, 239, 0.35);
+  margin-bottom: 12px;
+}
+
+.process-feature-body h3 {
+  margin: 0 0 10px;
+  font-size: clamp(1.32rem, 2.2vw, 1.72rem);
+  font-weight: 800;
+  line-height: 1.25;
+}
+
+.process-feature-body p {
+  margin: 0 0 22px;
+  font-size: 0.95rem;
+  color: #dbeafe;
+  line-height: 1.6;
+}
+
+.process-stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+.process-stats strong {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #ffcf96;
+  line-height: 1.15;
+}
+
+.process-stats span {
+  font-size: 0.78rem;
+  color: #cbd5e1;
+}
+
+/* Fullscreen Game Modal */
+.game-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 220;
+  background: rgba(7, 4, 10, 0.86);
+  backdrop-filter: blur(8px);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.game-modal-backdrop.open {
+  display: flex;
+  animation: fadeIn 0.2s ease;
+}
+
+.game-modal-stage {
+  position: relative;
+  width: 100%;
+  max-width: 440px;
+  height: min(92dvh, 800px);
+  border-radius: 28px;
+  overflow: hidden;
+  box-shadow: 0 32px 80px rgba(0, 0, 0, 0.65);
+  border: 2px solid rgba(250, 204, 21, 0.42);
+  background: #5e050d;
+}
+
+.game-modal-stage iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.game-modal-close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 5;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(15, 23, 42, 0.82);
+  color: #ffffff;
+  font-size: 1.4rem;
+  line-height: 1;
+  cursor: pointer;
+  display: grid;
+  place-items: center;
+}
+
+.game-modal-close:hover {
+  background: var(--abbank-orange);
+}
+
+@media (max-width: 1024px) {
+  .minigame-grid,
+  .process-feature-banner {
+    grid-template-columns: 1fr;
+  }
+
+  .minigame-info {
+    text-align: center;
+  }
+
+  .minigame-actions {
+    justify-content: center;
+  }
+
+  .process-feature-media {
+    aspect-ratio: 16 / 9;
+    min-height: 0;
+  }
+}
+
+@media (max-width: 600px) {
+  .phone-screen {
+    height: 620px;
+  }
+
+  .process-feature-body {
+    padding: 26px 22px;
+  }
+
+  .minigame-actions .btn {
+    width: 100%;
+  }
+
+  .game-modal-stage {
+    height: 94dvh;
+    border-radius: 18px;
+  }
+}

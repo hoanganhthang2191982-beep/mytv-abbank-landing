@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <title>Đập Niêu Đón Lộc – MyTV Tết Đinh Mùi 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-decor" aria-hidden="true">
+    <div class="lantern-glow lantern-left"></div>
+    <div class="lantern-glow lantern-right"></div>
+    <div class="bg-pattern"></div>
+  </div>
+
+  <main class="app-shell" id="app-shell">
+    <!-- Persistent Top Bar -->
+    <header class="topbar">
+      <button type="button" class="brand-badge" id="btn-home" title="Về trang chủ">
+        <span class="mytv-logo">MyTV</span>
+        <span class="brand-divider">•</span>
+        <span class="brand-tet">Tết Đinh Mùi 2027</span>
+      </button>
+      <div class="topbar-actions">
+        <button type="button" class="icon-btn" id="btn-sound" aria-label="Bật/tắt âm thanh" title="Âm thanh">
+          <span id="sound-icon">🔊</span>
+        </button>
+        <button type="button" class="pill-btn" id="btn-open-admin" title="Bảng xếp hạng & Công cụ Tester">
+          🏆 <span>BXH &amp; Tester</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- SCREEN 1: LANDING -->
+    <section class="screen active" id="screen-landing" aria-label="Màn hình chính">
+      <div class="screen-scroll landing-content">
+        <div class="hero-tag">Hội Xuân Giải Trí • MyTV × ABBANK</div>
+
+        <h1 class="hero-title">
+          <span class="title-top">ĐẬP NIÊU</span>
+          <span class="title-bottom">ĐÓN LỘC</span>
+        </h1>
+        <p class="hero-subtitle">Bật Tết Rực Rỡ Cùng <strong>MyTV</strong> – 100% Có Quà!</p>
+
+        <!-- Animated Hanging Pot Hero -->
+        <div class="hero-stage" aria-hidden="true">
+          <div class="stage-rope"></div>
+          <div class="hero-lantern hero-lantern-l"></div>
+          <div class="hero-lantern hero-lantern-r"></div>
+          <div class="hero-pot-swing">
+            <div class="hero-string"></div>
+            <div class="hero-pot-aura"></div>
+            <div class="hero-pot-body">
+              <div class="hero-pot-rim"></div>
+              <div class="hero-pot-emblem">LỘC</div>
+              <div class="hero-pot-shine"></div>
+            </div>
+          </div>
+          <div class="hero-mallet"></div>
+          <div class="spark spark-1">✦</div>
+          <div class="spark spark-2">✨</div>
+          <div class="spark spark-3">✦</div>
+        </div>
+
+        <!-- Prize Highlight Strip -->
+        <div class="prize-strip">
+          <div class="prize-item">
+            <span class="prize-emoji">📺</span>
+            <span class="prize-label">Smart TV 55"</span>
+          </div>
+          <div class="prize-sep">•</div>
+          <div class="prize-item">
+            <span class="prize-emoji">🎟️</span>
+            <span class="prize-label">Voucher VIP 50%</span>
+          </div>
+          <div class="prize-sep">•</div>
+          <div class="prize-item">
+            <span class="prize-emoji">🎁</span>
+            <span class="prize-label">Miễn phí 15 ngày</span>
+          </div>
+        </div>
+
+        <!-- Compact 4-item Pot Guide -->
+        <div class="pot-guide">
+          <div class="guide-card guide-red">
+            <span class="guide-dot"></span>
+            <div>
+              <strong>Niêu Đỏ (Phim Tết)</strong>
+              <span>+10 điểm</span>
+            </div>
+          </div>
+          <div class="guide-card guide-blue">
+            <span class="guide-dot"></span>
+            <div>
+              <strong>Niêu Xanh (Thể Thao)</strong>
+              <span>+15 điểm</span>
+            </div>
+          </div>
+          <div class="guide-card guide-gold">
+            <span class="guide-dot"></span>
+            <div>
+              <strong>Niêu Vàng (Đại Cát)</strong>
+              <span>+30 điểm</span>
+            </div>
+          </div>
+          <div class="guide-card guide-gray">
+            <span class="guide-dot"></span>
+            <div>
+              <strong>Niêu Xám (Giật Lag)</strong>
+              <span>-10đ &amp; choáng</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cta-zone">
+          <div class="turns-pill" id="landing-turns-pill">
+            🎟️ Lượt chơi còn lại: <strong id="landing-turns-count">3</strong>
+          </div>
+          <button type="button" class="btn-cta" id="btn-start-game">
+            <span>ĐẬP NGAY – MIỄN PHÍ</span>
+          </button>
+          <p class="cta-note">Chơi 20 giây • 5 giây cuối Giờ Vàng x2 điểm • Không cần đăng nhập trước</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCREEN 2: GAMEPLAY -->
+    <section class="screen" id="screen-game" aria-label="Màn hình chơi game">
+      <div class="game-hud">
+        <div class="hud-box hud-time">
+          <span class="hud-label">THỜI GIAN</span>
+          <strong class="hud-val" id="hud-timer">20.0s</strong>
+        </div>
+        <div class="hud-box hud-score">
+          <span class="hud-label">ĐIỂM SỐ</span>
+          <strong class="hud-val" id="hud-score">0</strong>
+        </div>
+        <div class="hud-box hud-combo" id="hud-combo-box">
+          <span class="hud-label">COMBO</span>
+          <strong class="hud-val" id="hud-combo">x1</strong>
+        </div>
+      </div>
+
+      <div class="rush-banner" id="rush-banner" aria-live="polite">
+        🔥 GIỜ VÀNG x2 ĐIỂM! 🔥
+      </div>
+
+      <div class="canvas-wrap" id="canvas-wrap">
+        <canvas id="game-canvas"></canvas>
+        <div class="stun-overlay" id="stun-overlay">
+          <div class="stun-badge">😵 GIẬT LAG!</div>
+        </div>
+        <div class="game-tip" id="game-tip">Chạm trực tiếp vào niêu để đập vỡ!</div>
+      </div>
+    </section>
+
+    <!-- SCREEN 3: RESULT & LEAD FORM -->
+    <section class="screen" id="screen-result" aria-label="Kết quả và nhận quà">
+      <div class="screen-scroll result-content">
+        <div class="result-header">
+          <div class="result-badge" id="result-title-badge">CAO THỦ HỘI XUÂN</div>
+          <div class="result-score-row">
+            <span class="result-score-num" id="result-score">0</span>
+            <span class="result-score-unit">điểm</span>
+          </div>
+          <div class="bonus-note hidden" id="result-bonus-note">✨ Đã cộng thưởng Cú Đập Chốt Hạ!</div>
+        </div>
+
+        <!-- Hit Breakdown -->
+        <div class="hit-breakdown">
+          <div class="hit-chip hit-red">
+            <span class="chip-dot"></span>
+            <span>Phim Tết</span>
+            <strong id="count-red">0</strong>
+          </div>
+          <div class="hit-chip hit-blue">
+            <span class="chip-dot"></span>
+            <span>Thể Thao</span>
+            <strong id="count-blue">0</strong>
+          </div>
+          <div class="hit-chip hit-gold">
+            <span class="chip-dot"></span>
+            <span>Đại Cát</span>
+            <strong id="count-gold">0</strong>
+          </div>
+          <div class="hit-chip hit-gray">
+            <span class="chip-dot"></span>
+            <span>Giật Lag</span>
+            <strong id="count-gray">0</strong>
+          </div>
+        </div>
+
+        <!-- Unlocked Reward Preview -->
+        <div class="reward-preview-card" id="reward-preview-card">
+          <div class="rpc-tag" id="rpc-tier">LỘC TÀI PHÁT</div>
+          <h2 class="rpc-title" id="rpc-title">Voucher Giảm 40% Gói MyTV</h2>
+          <p class="rpc-sub" id="rpc-sub">Kèm 01 Mã quay số trúng Smart TV 55"</p>
+        </div>
+
+        <!-- Lead Capture Form (No OTP) -->
+        <form class="lead-form" id="lead-form" novalidate>
+          <div class="form-head">
+            <h3>Để lại thông tin nhận mã ngay</h3>
+            <p>Bản test nội bộ: không cần xác thực OTP / SMS</p>
+          </div>
+
+          <div class="field">
+            <label for="lead-name">Họ và tên <span class="req">*</span></label>
+            <input type="text" id="lead-name" name="name" placeholder="Ví dụ: Nguyễn Minh Anh" maxlength="50" autocomplete="name" required />
+            <span class="field-error" id="err-name"></span>
+          </div>
+
+          <div class="field">
+            <label for="lead-phone">Số điện thoại <span class="req">*</span></label>
+            <input type="tel" id="lead-phone" name="phone" placeholder="Ví dụ: 0912345678" maxlength="10" inputmode="numeric" autocomplete="tel" required />
+            <span class="field-error" id="err-phone"></span>
+          </div>
+
+          <div class="field">
+            <label>Bạn đang sử dụng MyTV chưa?</label>
+            <div class="segmented" role="radiogroup" aria-label="Trạng thái MyTV">
+              <button type="button" class="seg-btn active" data-value="Chưa dùng MyTV" aria-pressed="true">Chưa dùng MyTV</button>
+              <button type="button" class="seg-btn" data-value="Đang dùng MyTV" aria-pressed="false">Đang dùng MyTV</button>
+            </div>
+          </div>
+
+          <label class="consent-row">
+            <input type="checkbox" id="lead-consent" checked />
+            <span>Đồng ý để MyTV liên hệ trao thưởng &amp; gửi ưu đãi Tết (dữ liệu chỉ lưu trên trình duyệt test).</span>
+          </label>
+          <span class="field-error" id="err-consent"></span>
+
+          <button type="submit" class="btn-cta btn-submit">
+            <span>NHẬN MÃ VOUCHER NGAY</span>
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <!-- SCREEN 4: REWARD, CARD & VIRAL LOOP -->
+    <section class="screen" id="screen-reward" aria-label="Quà tặng và thiệp Tết">
+      <div class="screen-scroll reward-content">
+        <div class="reward-congrats">
+          <div class="congrats-kicker">CHÚC MỪNG <span id="reward-player-name">BẠN</span>!</div>
+          <h2>Lộc Xuân Đã Mở Khóa</h2>
+        </div>
+
+        <!-- Ticket-Styled Voucher Card -->
+        <div class="voucher-ticket">
+          <div class="ticket-notch notch-left"></div>
+          <div class="ticket-notch notch-right"></div>
+          <div class="ticket-top">
+            <span class="ticket-tier" id="ticket-tier">LỘC TÀI PHÁT</span>
+            <span class="ticket-exp">HSD: 28/02/2027</span>
+          </div>
+          <div class="ticket-title" id="ticket-title">Giảm 40% Gói MyTV Phim Đặc Sắc</div>
+          <div class="ticket-extra" id="ticket-extra"></div>
+
+          <div class="ticket-code-box">
+            <div>
+              <span class="code-label">MÃ VOUCHER MYTV</span>
+              <strong class="code-value" id="ticket-voucher-code">MYTVPHIM40-8X2K</strong>
+            </div>
+            <button type="button" class="btn-copy" id="btn-copy-voucher">Sao chép</button>
+          </div>
+
+          <div class="ticket-lucky-row">
+            <span>🎟️ Mã quay số Smart TV:</span>
+            <strong id="ticket-lucky-code">TV2027-XXXX</strong>
+          </div>
+
+          <button type="button" class="btn-activate" id="btn-activate-mytv">
+            🚀 Kích hoạt ngay trên MyTV (Demo)
+          </button>
+        </div>
+
+        <!-- Tailored Content Recommendation -->
+        <div class="content-rec-card">
+          <div class="rec-header">
+            <span class="rec-icon" id="rec-icon">🎬</span>
+            <div>
+              <strong id="rec-heading">Gợi ý xem Tết đúng gu của bạn</strong>
+              <span id="rec-subtitle">Dựa trên loại niêu bạn đập nhiều nhất</span>
+            </div>
+          </div>
+          <ul class="rec-list" id="rec-list"></ul>
+        </div>
+
+        <!-- Personalized Tết Greeting Card -->
+        <div class="tet-card-box">
+          <div class="section-mini-title">🧧 Thiệp Chúc Tết Cá Nhân Hóa</div>
+          <div class="card-canvas-wrap">
+            <canvas id="card-canvas" width="720" height="960"></canvas>
+          </div>
+          <button type="button" class="btn-secondary btn-download" id="btn-download-card">
+            ⬇️ Tải Thiệp Về Máy (PNG)
+          </button>
+        </div>
+
+        <!-- Viral Loop Missions -->
+        <div class="viral-box">
+          <div class="section-mini-title">
+            ⚡ Săn Thêm Lượt Đập
+            <span class="viral-turns-tag">Còn <strong id="reward-turns-count">0</strong> lượt</span>
+          </div>
+          <div class="mission-list">
+            <button type="button" class="mission-btn" id="mission-share" data-mission="share" data-bonus="2">
+              <div class="mission-info">
+                <span class="m-icon">📣</span>
+                <div>
+                  <strong>Chia sẻ kết quả lên Facebook</strong>
+                  <span>Kèm hashtag #DapNieuDonLocMyTV</span>
+                </div>
+              </div>
+              <span class="m-reward">+2 lượt</span>
+            </button>
+            <button type="button" class="mission-btn" id="mission-invite" data-mission="invite" data-bonus="2">
+              <div class="mission-info">
+                <span class="m-icon">🤝</span>
+                <div>
+                  <strong>Sao chép link mời bạn bè</strong>
+                  <span>Gửi bạn chơi cùng nhận lộc Tết</span>
+                </div>
+              </div>
+              <span class="m-reward">+2 lượt</span>
+            </button>
+            <button type="button" class="mission-btn" id="mission-follow" data-mission="follow" data-bonus="1">
+              <div class="mission-info">
+                <span class="m-icon">💙</span>
+                <div>
+                  <strong>Follow Fanpage MyTV</strong>
+                  <span>Cập nhật phim Tết &amp; lịch quay số</span>
+                </div>
+              </div>
+              <span class="m-reward">+1 lượt</span>
+            </button>
+          </div>
+        </div>
+
+        <button type="button" class="btn-cta btn-replay" id="btn-replay">
+          <span>CHƠI LẠI PHỤC THÙ</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- BONUS MODAL: CÚ ĐẬP CHỐT HẠ -->
+  <div class="modal-backdrop hidden" id="modal-bonus" role="dialog" aria-modal="true" aria-labelledby="bonus-heading">
+    <div class="modal-card modal-bonus-card">
+      <div class="bonus-kicker">🔥 ĐỦ MỐC ≥ 120 ĐIỂM – MỞ KHÓA THƯỞNG NÓNG</div>
+      <h2 id="bonus-heading">Cú Đập Chốt Hạ!</h2>
+      <p class="bonus-desc" id="bonus-desc">
+        Bạn có muốn thử <strong>1 cú đập Niêu Bí Ẩn</strong> để <strong>nâng hạng Voucher</strong> &amp; <strong>nhân đôi mã quay số</strong>?
+        <em>(Trượt vẫn giữ nguyên quà hiện tại!)</em>
+      </p>
+
+      <!-- Choice state -->
+      <div id="bonus-choice-view" class="bonus-actions">
+        <button type="button" class="btn-cta" id="btn-bonus-try">
+          <span>ĐẬP NIÊU BÍ ẨN NGAY!</span>
+        </button>
+        <button type="button" class="btn-ghost" id="btn-bonus-skip">
+          Nhận quà hiện tại luôn
+        </button>
+      </div>
+
+      <!-- Active timing bar state -->
+      <div id="bonus-play-view" class="hidden">
+        <div class="mystery-pot-icon" id="mystery-pot-icon">🏺</div>
+        <div class="timing-bar-wrap">
+          <div class="timing-bar-track" id="timing-bar-track">
+            <div class="timing-sweet-spot" id="timing-sweet-spot">
+              <span>VÙNG VÀNG</span>
+            </div>
+            <div class="timing-cursor" id="timing-cursor"></div>
+          </div>
+        </div>
+        <button type="button" class="btn-cta btn-tap-bonus" id="btn-bonus-tap">
+          <span>CHẠM ĐẬP NGAY!</span>
+        </button>
+      </div>
+
+      <!-- Result state -->
+      <div id="bonus-result-view" class="hidden">
+        <div class="bonus-result-emoji" id="bonus-result-emoji">🎉</div>
+        <h3 id="bonus-result-title">TRÚNG VÙNG VÀNG!</h3>
+        <p id="bonus-result-msg">Bạn đã được nâng hạng quà tặng &amp; +50 điểm thưởng!</p>
+        <button type="button" class="btn-cta" id="btn-bonus-continue">
+          <span>XEM QUÀ NGAY</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ADMIN / LEADERBOARD & TESTER MODAL -->
+  <div class="modal-backdrop hidden" id="modal-admin" role="dialog" aria-modal="true" aria-labelledby="admin-heading">
+    <div class="modal-card modal-admin-card">
+      <div class="modal-head">
+        <h2 id="admin-heading">BXH &amp; Công Cụ Test Nội Bộ</h2>
+        <button type="button" class="modal-close" id="btn-close-admin" aria-label="Đóng">✕</button>
+      </div>
+
+      <div class="modal-tabs">
+        <button type="button" class="tab-btn active" data-tab="leaderboard">🏆 Bảng Xếp Hạng</button>
+        <button type="button" class="tab-btn" data-tab="leads">📋 Dữ Liệu Lead (<span id="leads-count-badge">0</span>)</button>
+      </div>
+
+      <div class="tab-panel active" id="tab-leaderboard">
+        <div class="lb-list" id="leaderboard-list"></div>
+      </div>
+
+      <div class="tab-panel" id="tab-leads">
+        <div class="tester-toolbar">
+          <button type="button" class="tool-btn tool-primary" id="btn-export-csv">📥 Xuất CSV (Excel)</button>
+          <button type="button" class="tool-btn tool-gold" id="btn-add-turns">➕ Thêm +5 lượt test</button>
+          <button type="button" class="tool-btn tool-danger" id="btn-reset-data">🗑️ Xóa dữ liệu test</button>
+        </div>
+        <div class="table-scroll">
+          <table class="leads-table">
+            <thead>
+              <tr>
+                <th>Họ tên</th>
+                <th>SĐT</th>
+                <th>MyTV</th>
+                <th>Điểm</th>
+                <th>Hạng quà</th>
+                <th>Mã Voucher</th>
+                <th>Mã Quay Số</th>
+                <th>Thời gian</th>
+              </tr>
+            </thead>
+            <tbody id="leads-table-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ACTIVATION DEMO MODAL -->
+  <div class="modal-backdrop hidden" id="modal-activate" role="dialog" aria-modal="true" aria-labelledby="activate-heading">
+    <div class="modal-card modal-activate-card">
+      <div class="modal-head">
+        <h2 id="activate-heading">Hướng dẫn kích hoạt (Demo)</h2>
+        <button type="button" class="modal-close" id="btn-close-activate" aria-label="Đóng">✕</button>
+      </div>
+      <div class="activate-steps">
+        <p>Ở bản chính thức, nút này sẽ mở <strong>Deep Link</strong> thẳng vào ứng dụng MyTV và tự động áp mã:</p>
+        <div class="activate-code-pill" id="activate-code-preview">MYTV-XXXX</div>
+        <ol>
+          <li>Mở ứng dụng <strong>MyTV</strong> trên Smart TV hoặc điện thoại.</li>
+          <li>Chọn mục <strong>Tài khoản → Nhập mã Voucher / Quà tặng</strong>.</li>
+          <li>Dán mã vừa sao chép để mở khóa gói giải trí Tết ngay!</li>
+        </ol>
+        <button type="button" class="btn-cta" id="btn-activate-ok"><span>ĐÃ HIỂU</span></button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="audio.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
