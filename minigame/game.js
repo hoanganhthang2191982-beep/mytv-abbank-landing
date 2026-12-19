@@ -390,7 +390,7 @@
 
   function startRound() {
     if (state.turns <= 0) {
-      showToast('Bạn đã hết lượt! Hoàn thành nhiệm vụ hoặc thêm lượt trong BXH & Tester.');
+      showToast('Bạn đã hết lượt! Hoàn thành nhiệm vụ hoặc nhận thêm lượt trong Bảng xếp hạng.');
       openAdminModal('leads');
       return;
     }
@@ -1509,7 +1509,7 @@
       emptyCell.style.textAlign = 'center';
       emptyCell.style.padding = '16px';
       emptyCell.style.color = '#7c4a3e';
-      emptyCell.textContent = 'Chưa có dữ liệu Lead test. Hãy chơi thử và điền form nhận quà!';
+      emptyCell.textContent = 'Chưa có dữ liệu tham gia. Hãy chơi ngay và điền thông tin nhận quà!';
       emptyRow.appendChild(emptyCell);
       els.leadsTableBody.appendChild(emptyRow);
       return;
@@ -1559,7 +1559,7 @@
     var url = URL.createObjectURL(blob);
     var a = document.createElement('a');
     a.href = url;
-    a.download = 'mytv-dap-nieu-leads-test.csv';
+    a.download = 'mytv-dap-nieu-leads.csv';
     document.body.appendChild(a);
     a.click();
     document.body.removeChild(a);
@@ -1571,7 +1571,7 @@
     state.turns += 5;
     saveState();
     updateTurnsUI();
-    showToast('Đã cộng thêm +5 lượt chơi test!');
+    showToast('Đã cộng thêm +5 lượt chơi mới!');
   }
 
   function resetTestData() {
@@ -1580,7 +1580,7 @@
     updateTurnsUI();
     renderLeaderboard();
     renderLeadsTable();
-    showToast('Đã xóa toàn bộ dữ liệu test và đặt lại 3 lượt!');
+    showToast('Đã đặt lại phiên chơi và làm mới 3 lượt!');
   }
 
   // ==================== INIT ====================
