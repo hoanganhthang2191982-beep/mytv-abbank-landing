@@ -1954,22 +1954,21 @@ input[type="range"].brand-range::-moz-range-thumb {
 .site-footer {
   background: var(--navy-950);
   color: var(--ink-on-dark-muted);
-  padding: 60px 0 36px;
+  padding: 60px 0 0;
 }
 
 .footer-grid {
   display: grid;
   grid-template-columns: 1.25fr 1fr 1fr 0.9fr;
   gap: 36px;
-  padding-bottom: 40px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  padding-bottom: 44px;
 }
 
 .footer-logos {
   display: flex;
   align-items: center;
   flex-wrap: wrap;
-  gap: 14px;
+  gap: 16px;
   margin-bottom: 16px;
 }
 
@@ -1978,17 +1977,11 @@ input[type="range"].brand-range::-moz-range-thumb {
   width: auto;
 }
 
-.footer-logo-pill {
-  background: #ffffff;
-  border-radius: 9px;
-  padding: 5px 10px;
-  display: inline-flex;
-  align-items: center;
-}
-
-.footer-logo-pill img {
-  height: 20px;
+.footer-logo-vnpt {
+  height: 30px;
   width: auto;
+  display: block;
+  filter: brightness(0) invert(1);
 }
 
 .footer-logo-abb {
@@ -2036,24 +2029,111 @@ input[type="range"].brand-range::-moz-range-thumb {
   letter-spacing: 0.02em;
 }
 
+/* Official VNPT Homepage Corporate Identity Band */
+.footer-vnpt-identity {
+  background: #464646;
+  color: #ffffff;
+  padding: 28px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.footer-vnpt-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+}
+
+.footer-vnpt-mark {
+  display: inline-flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.footer-vnpt-mark img {
+  height: 44px;
+  width: auto;
+  display: block;
+}
+
+.footer-vnpt-info {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.87rem;
+  line-height: 1.55;
+  color: #f1f5f9;
+}
+
+.footer-vnpt-info p {
+  margin: 0;
+}
+
+.footer-vnpt-info p + p {
+  margin-top: 4px;
+}
+
+.footer-vnpt-info .vnpt-org-name {
+  font-size: 1rem;
+  font-weight: 800;
+  letter-spacing: 0.015em;
+  color: #ffffff;
+  margin-bottom: 6px;
+}
+
+.footer-vnpt-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex-shrink: 0;
+}
+
+.footer-vnpt-social a {
+  display: inline-flex;
+  border-radius: 50%;
+  transition: transform 0.2s var(--ease), opacity 0.2s ease;
+}
+
+.footer-vnpt-social a:hover {
+  transform: translateY(-2px);
+  opacity: 0.92;
+}
+
+.footer-vnpt-social img {
+  width: 38px;
+  height: 38px;
+  display: block;
+}
+
+.footer-bottom-band {
+  background: #2d2d2d;
+  padding: 18px 0;
+}
+
 .footer-bottom {
-  padding-top: 24px;
+  padding-top: 0;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
   gap: 12px;
   font-size: 0.8rem;
-  color: #829ab5;
+  color: #cbd5e1;
 }
 
 .footer-bottom-links {
   display: flex;
+  flex-wrap: wrap;
   gap: 18px;
 }
 
 .footer-bottom-links a:hover {
   color: #ffffff;
+}
+
+.footer-vnpt-bar {
+  width: 100%;
+  height: 5px;
+  background: #0075ff;
 }
 
 /* ==========================================================================
@@ -2330,8 +2410,14 @@ input[type="range"].brand-range::-moz-range-thumb {
     display: flex;
   }
 
-  .site-footer {
-    padding-bottom: 96px;
+  .footer-vnpt-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .footer-bottom-band {
+    padding-bottom: 84px;
   }
 }
 
